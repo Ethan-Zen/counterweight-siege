@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counterweight — a siege physics sandbox</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1119; }
+  #wrap { position: fixed; inset: 0; }
+  #game { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" aria-label="Counterweight: build a siege engine from oak, steel, rope and lead, then fire a stone at a stone wall"></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script>window.__errs=[];addEventListener("error",e=>{window.__errs.push(e.message+" @ "+e.filename+":"+e.lineno);document.body.setAttribute("data-error",window.__errs.join(" | "))});addEventListener("unhandledrejection",e=>{document.body.setAttribute("data-error","promise: "+e.reason)})</script>
+<script src="./vendor/matter.min.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

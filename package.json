@@ -1,0 +1,8 @@
+{
+  "name": "counterweight-siege",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Counterweight: a siege physics sandbox that runs offline in a browser",
+  "license": "MIT"
+}
